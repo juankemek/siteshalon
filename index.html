@@ -1,0 +1,1434 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shalon Veículos | Encontre o Veículo Ideal em Pelotas</title>
+    <meta name="description" content="Shalon Veículos. Encontre o veículo ideal para o seu dia a dia com segurança e transparência. Seminovos e usados com procedência e financiamento facilitado em Pelotas - RS.">
+    
+    <!-- Open Graph / Redes Sociais -->
+    <meta property="og:title" content="Shalon Veículos | Qualidade e Procedência">
+    <meta property="og:description" content="Conheça nosso estoque de veículos seminovos e usados, selecionados com cuidado para oferecer qualidade e boas condições de negociação.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://www.shalonveiculos.com.br">
+    
+    <link rel="icon" href="https://placehold.co/32x32/0F172A/FFFFFF?text=S" type="image/png">
+
+    <!-- Fontes Google: Poppins e Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Schema.org para SEO LocalBusiness -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "AutoDealer",
+      "name": "Shalon Veículos",
+      "image": "https://placehold.co/600x400/0F172A/FFFFFF?text=Shalon+Veiculos",
+      "@id": "",
+      "url": "https://www.shalonveiculos.com.br",
+      "telephone": "+5553991327717",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Rua Major Francisco Nunes de Souza, 4056",
+        "addressLocality": "Fragata, Pelotas",
+        "addressRegion": "RS",
+        "postalCode": "96000-000",
+        "addressCountry": "BR"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": -31.7654,
+        "longitude": -52.3376
+      }
+    }
+    </script>
+
+    <style>
+        :root {
+            /* Paleta de Cores */
+            --color-primary: #0F172A;
+            --color-secondary: #1E293B;
+            --color-accent: #25D366;
+            --color-accent-hover: #1EBE55;
+            --color-white: #FFFFFF;
+            --color-bg-light: #F8FAFC;
+            --color-text-muted: #64748B;
+            
+            /* Tipografia */
+            --font-headings: 'Poppins', sans-serif;
+            --font-body: 'Inter', sans-serif;
+            
+            /* Dimensões */
+            --header-height: 80px;
+            --container-width: 1200px;
+            
+            /* Animações e Sombras */
+            --transition: all 0.3s ease;
+            --shadow-sm: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+            --shadow-md: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+            --shadow-lg: 0 20px 25px -5px rgba(0, 0, 0, 0.1);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: var(--font-body);
+            color: var(--color-secondary);
+            background-color: var(--color-white);
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        h1, h2, h3, h4, h5, h6 {
+            font-family: var(--font-headings);
+            color: var(--color-primary);
+            font-weight: 600;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        ul {
+            list-style: none;
+        }
+
+        img {
+            max-width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        .container {
+            max-width: var(--container-width);
+            margin: 0 auto;
+            padding: 0 5%;
+        }
+
+        /* CORREÇÃO DE LAYOUT: Previne que o header fixo cubra o título das seções nas âncoras */
+        section {
+            scroll-margin-top: var(--header-height);
+        }
+
+        .section-padding {
+            padding: 100px 0;
+        }
+
+        .bg-light {
+            background-color: var(--color-bg-light);
+        }
+
+        .text-center { text-align: center; }
+
+        .section-title {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+        }
+
+        .section-subtitle {
+            color: var(--color-text-muted);
+            font-size: 1.1rem;
+            max-width: 600px;
+            margin: 0 auto 3rem auto;
+        }
+
+        /* Buttons */
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.5rem;
+            padding: 14px 28px;
+            border-radius: 8px;
+            font-family: var(--font-headings);
+            font-weight: 500;
+            font-size: 1rem;
+            cursor: pointer;
+            transition: var(--transition);
+            border: none;
+        }
+
+        .btn-whatsapp {
+            background-color: var(--color-accent);
+            color: var(--color-white);
+            box-shadow: 0 4px 15px rgba(37, 211, 102, 0.3);
+        }
+
+        .btn-whatsapp:hover {
+            background-color: var(--color-accent-hover);
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(37, 211, 102, 0.4);
+        }
+
+        .btn-outline {
+            background-color: transparent;
+            color: var(--color-primary);
+            border: 2px solid var(--color-primary);
+        }
+
+        .btn-outline:hover {
+            background-color: var(--color-primary);
+            color: var(--color-white);
+        }
+
+        /* Header */
+        header {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: var(--header-height);
+            background-color: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+            z-index: 1000;
+            transition: var(--transition);
+            border-bottom: 1px solid rgba(0,0,0,0.05);
+        }
+
+        header.scrolled {
+            box-shadow: var(--shadow-sm);
+        }
+
+        .header-content {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            height: 100%;
+        }
+
+        .logo {
+            font-family: var(--font-headings);
+            font-size: 1.8rem;
+            font-weight: 700;
+            color: var(--color-primary);
+            letter-spacing: -1px;
+        }
+        
+        .logo span {
+            color: var(--color-accent);
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 2rem;
+            align-items: center;
+        }
+
+        .nav-links a {
+            font-size: 0.95rem;
+            font-weight: 500;
+            color: var(--color-secondary);
+            transition: var(--transition);
+        }
+
+        .nav-links a:hover {
+            color: var(--color-accent);
+        }
+
+        .menu-toggle {
+            display: none;
+            font-size: 1.5rem;
+            color: var(--color-primary);
+            cursor: pointer;
+            background: none;
+            border: none;
+        }
+
+        /* Hero Section */
+        .hero {
+            padding-top: calc(var(--header-height) + 40px);
+            padding-bottom: 80px;
+            background: linear-gradient(135deg, var(--color-bg-light) 0%, #FFFFFF 100%);
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+        }
+
+        .hero-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+            align-items: center;
+        }
+
+        .hero-content h1 {
+            font-size: 3.2rem;
+            line-height: 1.2;
+            margin-bottom: 1.5rem;
+            letter-spacing: -1px;
+        }
+
+        .hero-content p {
+            font-size: 1.1rem;
+            color: var(--color-text-muted);
+            margin-bottom: 2.5rem;
+        }
+
+        .hero-buttons {
+            display: flex;
+            gap: 1rem;
+            margin-bottom: 3rem;
+        }
+
+        .hero-features {
+            display: flex;
+            flex-direction: column;
+            gap: 0.8rem;
+        }
+
+        .hero-features li {
+            display: flex;
+            align-items: center;
+            gap: 0.8rem;
+            font-weight: 500;
+            color: var(--color-secondary);
+        }
+
+        .hero-features i {
+            color: var(--color-accent);
+            font-size: 1.2rem;
+        }
+
+        .hero-image img {
+            border-radius: 16px;
+            box-shadow: var(--shadow-lg);
+            animation: float 6s ease-in-out infinite;
+        }
+
+        @keyframes float {
+            0% { transform: translateY(0px); }
+            50% { transform: translateY(-15px); }
+            100% { transform: translateY(0px); }
+        }
+
+        /* Sobre Section */
+        .sobre-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+            align-items: center;
+        }
+
+        .sobre-image img {
+            border-radius: 16px;
+            box-shadow: var(--shadow-md);
+        }
+
+        .sobre-content h2 {
+            font-size: 2.5rem;
+            margin-bottom: 1.5rem;
+            line-height: 1.3;
+        }
+
+        .sobre-content p {
+            color: var(--color-text-muted);
+            font-size: 1.1rem;
+            margin-bottom: 2rem;
+        }
+
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 1.5rem;
+            margin-top: 2rem;
+        }
+
+        .stat-item h3 {
+            font-size: 2.5rem;
+            color: var(--color-accent);
+            margin-bottom: 0.5rem;
+        }
+        
+        .stat-item p {
+            font-size: 0.9rem;
+            color: var(--color-secondary);
+            font-weight: 500;
+            margin: 0;
+        }
+
+        /* Serviços */
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+        }
+
+        .service-card {
+            background: var(--color-white);
+            padding: 2.5rem;
+            border-radius: 12px;
+            box-shadow: var(--shadow-sm);
+            transition: var(--transition);
+            border: 1px solid rgba(0,0,0,0.03);
+        }
+
+        .service-card:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--shadow-lg);
+            border-color: rgba(37, 211, 102, 0.2);
+        }
+
+        .service-icon {
+            width: 60px;
+            height: 60px;
+            background-color: rgba(37, 211, 102, 0.1);
+            color: var(--color-accent);
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.8rem;
+            margin-bottom: 1.5rem;
+            transition: var(--transition);
+        }
+
+        .service-card:hover .service-icon {
+            background-color: var(--color-accent);
+            color: var(--color-white);
+        }
+
+        .service-card h3 {
+            font-size: 1.3rem;
+            margin-bottom: 1rem;
+        }
+
+        .service-card p {
+            color: var(--color-text-muted);
+            font-size: 0.95rem;
+        }
+
+        /* Diferenciais */
+        .diferenciais-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 1.5rem;
+        }
+
+        .dif-card {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            background-color: var(--color-bg-light);
+            padding: 1.5rem;
+            border-radius: 8px;
+            transition: var(--transition);
+        }
+        
+        .dif-card:hover {
+            background-color: var(--color-white);
+            box-shadow: var(--shadow-md);
+        }
+
+        .dif-card i {
+            color: var(--color-accent);
+            font-size: 1.5rem;
+        }
+
+        .dif-card h3 {
+            font-size: 1.1rem;
+            margin: 0;
+        }
+
+        /* Estoque */
+        .filters {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1rem;
+            justify-content: center;
+            margin-bottom: 3rem;
+        }
+
+        .filter-select {
+            padding: 10px 20px;
+            border: 1px solid #E2E8F0;
+            border-radius: 8px;
+            background-color: var(--color-white);
+            font-family: var(--font-body);
+            color: var(--color-text-muted);
+            outline: none;
+            cursor: pointer;
+            font-size: 0.95rem;
+        }
+
+        .estoque-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 2rem;
+        }
+
+        .car-card {
+            background: var(--color-white);
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: var(--shadow-sm);
+            transition: var(--transition);
+            display: flex;
+            flex-direction: column;
+        }
+
+        .car-card:hover {
+            transform: translateY(-8px);
+            box-shadow: var(--shadow-lg);
+        }
+
+        .car-image {
+            width: 100%;
+            height: 220px;
+            object-fit: cover;
+        }
+
+        .car-content {
+            padding: 1.5rem;
+            display: flex;
+            flex-direction: column;
+            flex-grow: 1;
+        }
+
+        .car-title {
+            font-size: 1.25rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .car-price {
+            font-size: 1.5rem;
+            color: var(--color-primary);
+            font-weight: 700;
+            font-family: var(--font-headings);
+            margin-bottom: 1rem;
+        }
+
+        .car-details {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 0.8rem;
+            margin-bottom: 1.5rem;
+            padding-bottom: 1.5rem;
+            border-bottom: 1px solid #E2E8F0;
+            flex-grow: 1;
+        }
+
+        .car-detail-item {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            font-size: 0.85rem;
+            color: var(--color-text-muted);
+        }
+
+        .car-detail-item i {
+            color: var(--color-primary);
+        }
+
+        .car-card .btn {
+            width: 100%;
+        }
+
+        /* CORREÇÃO UX/UI: Depoimentos usando CSS Scroll Snap para Mobile */
+        .carousel-wrapper {
+            position: relative;
+            padding: 20px 0;
+            margin: 0 -5%; /* Sangrar nas bordas do mobile */
+        }
+        
+        .carousel-track {
+            display: flex;
+            gap: 1.5rem;
+            overflow-x: auto;
+            scroll-snap-type: x mandatory;
+            padding: 10px 5%; /* Compensa o sangramento */
+            scrollbar-width: none; /* Firefox */
+            -ms-overflow-style: none;  /* IE and Edge */
+        }
+        
+        .carousel-track::-webkit-scrollbar {
+            display: none; /* Chrome, Safari */
+        }
+
+        .depoimento-card {
+            min-width: 320px;
+            max-width: 400px;
+            background: var(--color-white);
+            padding: 2rem;
+            border-radius: 12px;
+            box-shadow: var(--shadow-sm);
+            flex-shrink: 0;
+            scroll-snap-align: center;
+            border: 1px solid rgba(0,0,0,0.03);
+        }
+
+        .stars {
+            color: #F59E0B;
+            margin-bottom: 1rem;
+        }
+
+        .depoimento-text {
+            font-size: 1rem;
+            font-style: italic;
+            color: var(--color-text-muted);
+            margin-bottom: 1.5rem;
+        }
+
+        .depoimento-author {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+        }
+
+        .depoimento-author img {
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            object-fit: cover;
+        }
+        
+        .author-info h4 {
+            margin: 0;
+            font-size: 1rem;
+        }
+
+        /* FAQ */
+        .faq-container {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .faq-item {
+            background: var(--color-white);
+            border: 1px solid #E2E8F0;
+            border-radius: 8px;
+            margin-bottom: 1rem;
+            overflow: hidden;
+        }
+
+        .faq-question {
+            padding: 1.5rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            cursor: pointer;
+            font-family: var(--font-headings);
+            font-weight: 500;
+            color: var(--color-primary);
+            background: none;
+            border: none;
+            width: 100%;
+            text-align: left;
+            font-size: 1.1rem;
+            transition: var(--transition);
+        }
+
+        .faq-question:hover {
+            color: var(--color-accent);
+        }
+
+        .faq-question i {
+            transition: transform 0.3s ease;
+        }
+
+        .faq-item.active .faq-question i {
+            transform: rotate(180deg);
+        }
+
+        .faq-answer {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.3s ease-out;
+            background-color: var(--color-bg-light);
+        }
+
+        .faq-answer-inner {
+            padding: 0 1.5rem 1.5rem 1.5rem;
+            color: var(--color-text-muted);
+        }
+
+        /* Localização e Contato */
+        .contato-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+        }
+
+        .map-container {
+            border-radius: 12px;
+            overflow: hidden;
+            height: 400px;
+            box-shadow: var(--shadow-md);
+        }
+
+        .map-container iframe {
+            width: 100%;
+            height: 100%;
+            border: 0;
+        }
+
+        .contact-info {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            gap: 2rem;
+        }
+
+        .contact-item {
+            display: flex;
+            align-items: flex-start;
+            gap: 1rem;
+        }
+
+        .contact-item i {
+            font-size: 1.5rem;
+            color: var(--color-accent);
+            margin-top: 5px;
+        }
+
+        .contact-item h4 {
+            margin-bottom: 0.2rem;
+        }
+        
+        .contact-item p {
+            color: var(--color-text-muted);
+        }
+
+        /* CTA Final */
+        .cta-section {
+            background-color: var(--color-primary);
+            color: var(--color-white);
+            text-align: center;
+            padding: 80px 0;
+        }
+
+        .cta-section h2 {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+            color: var(--color-white);
+        }
+
+        .cta-section p {
+            font-size: 1.1rem;
+            margin-bottom: 2.5rem;
+            color: #94A3B8;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #0B1120;
+            color: var(--color-white);
+            padding: 60px 0 100px 0; /* Padding inferior maior para o botão flutuante não sobrepor */
+        }
+
+        .footer-grid {
+            display: grid;
+            grid-template-columns: 2fr 1fr 1fr;
+            gap: 3rem;
+            margin-bottom: 3rem;
+        }
+
+        .footer-brand p {
+            color: #94A3B8;
+            margin-top: 1rem;
+            max-width: 300px;
+        }
+
+        .footer-title {
+            color: var(--color-white);
+            font-size: 1.2rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .footer-links {
+            display: flex;
+            flex-direction: column;
+            gap: 0.8rem;
+        }
+
+        .footer-links a {
+            color: #94A3B8;
+            transition: var(--transition);
+        }
+
+        .footer-links a:hover {
+            color: var(--color-accent);
+        }
+
+        .footer-bottom {
+            border-top: 1px solid rgba(255,255,255,0.1);
+            padding-top: 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            color: #94A3B8;
+            font-size: 0.9rem;
+            flex-wrap: wrap; /* Correção para telas pequenas */
+            gap: 1rem;
+        }
+
+        .social-links {
+            display: flex;
+            gap: 1rem;
+        }
+
+        .social-links a {
+            color: var(--color-white);
+            background-color: rgba(255,255,255,0.1);
+            width: 36px;
+            height: 36px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 50%;
+            transition: var(--transition);
+        }
+
+        .social-links a:hover {
+            background-color: var(--color-accent);
+        }
+
+        /* Float WhatsApp */
+        .float-wa {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            width: 60px;
+            height: 60px;
+            background-color: var(--color-accent);
+            color: var(--color-white);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2.2rem;
+            box-shadow: var(--shadow-lg);
+            z-index: 9999;
+            transition: var(--transition);
+            animation: pulse 2s infinite;
+        }
+
+        .float-wa:hover {
+            background-color: var(--color-accent-hover);
+            transform: scale(1.1);
+            animation: none;
+        }
+
+        @keyframes pulse {
+            0% { box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.7); }
+            70% { box-shadow: 0 0 0 15px rgba(37, 211, 102, 0); }
+            100% { box-shadow: 0 0 0 0 rgba(37, 211, 102, 0); }
+        }
+
+        /* Animations Classes */
+        .reveal {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 0.8s ease-out;
+        }
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        .delay-1 { transition-delay: 0.1s; }
+        .delay-2 { transition-delay: 0.2s; }
+        .delay-3 { transition-delay: 0.3s; }
+
+        /* Responsividade */
+        @media (max-width: 992px) {
+            .hero-grid, .sobre-grid, .contato-grid {
+                grid-template-columns: 1fr;
+                gap: 3rem;
+            }
+            .hero { text-align: center; }
+            .hero-buttons { justify-content: center; }
+            .hero-features { align-items: center; }
+            .hero-content h1 { font-size: 2.8rem; }
+            .footer-grid { grid-template-columns: 1fr; gap: 2rem; }
+        }
+
+        @media (max-width: 768px) {
+            .nav-links {
+                position: fixed;
+                top: var(--header-height);
+                left: -100%;
+                width: 100%;
+                height: calc(100vh - var(--header-height));
+                background-color: var(--color-white);
+                flex-direction: column;
+                align-items: center;
+                justify-content: center;
+                gap: 2rem;
+                transition: var(--transition);
+                box-shadow: inset 0 10px 10px -10px rgba(0,0,0,0.1);
+            }
+            .nav-links.active {
+                left: 0;
+            }
+            .menu-toggle {
+                display: block;
+            }
+            .stats-grid {
+                grid-template-columns: 1fr;
+                gap: 2rem;
+                text-align: center;
+            }
+            .hero-content h1 { font-size: 2.2rem; }
+            .section-title { font-size: 2rem; }
+            .footer-bottom { flex-direction: column; text-align: center; }
+            
+            /* Ajuste para o padding inferior no mobile por causa do botão do Whats */
+            footer { padding-bottom: 120px; } 
+        }
+        
+        @media (max-width: 480px) {
+            .hero-buttons { flex-direction: column; }
+            .hero-buttons .btn { width: 100%; }
+            .depoimento-card { min-width: 85vw; padding: 1.5rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <header id="header">
+        <div class="container header-content">
+            <a href="#" class="logo">Shalon<span>.</span></a>
+            
+            <nav class="nav-links" id="nav-links">
+                <a href="#inicio">Início</a>
+                <a href="#sobre">Sobre</a>
+                <a href="#servicos">Serviços</a>
+                <a href="#diferenciais">Diferenciais</a>
+                <a href="#estoque">Estoque</a>
+                <a href="#depoimentos">Depoimentos</a>
+                <a href="#faq">FAQ</a>
+                <a href="#contato">Contato</a>
+                <a href="#" class="btn btn-whatsapp wa-link" target="_blank" aria-label="Contato pelo WhatsApp">
+                    <i class="fab fa-whatsapp"></i> WhatsApp
+                </a>
+            </nav>
+
+            <button class="menu-toggle" id="menu-toggle" aria-label="Abrir Menu">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <section id="inicio" class="hero">
+            <div class="container hero-grid">
+                <div class="hero-content reveal">
+                    <!-- COPY CORRIGIDO: Mais focado no benefício e na conversão -->
+                    <h1>Seu próximo carro com procedência garantida e o melhor negócio de Pelotas.</h1>
+                    <p>Conheça nosso estoque selecionado de veículos seminovos e usados. Oferecemos máxima qualidade, laudo aprovado e as melhores condições de financiamento do mercado.</p>
+                    
+                    <div class="hero-buttons">
+                        <a href="#" class="btn btn-whatsapp wa-link" target="_blank">
+                            <i class="fab fa-whatsapp"></i> Falar com Consultor
+                        </a>
+                        <a href="#estoque" class="btn btn-outline">
+                            Ver Estoque
+                        </a>
+                    </div>
+
+                    <!-- COPY CORRIGIDO: Adição do Laudo Cautelar (Gatilho de Confiança) -->
+                    <ul class="hero-features">
+                        <li><i class="fas fa-check-circle"></i> 100% Laudo Cautelar Aprovado</li>
+                        <li><i class="fas fa-check-circle"></i> Veículos com procedência garantida</li>
+                        <li><i class="fas fa-check-circle"></i> Financiamento rápido e facilitado</li>
+                    </ul>
+                </div>
+                
+                <div class="hero-image reveal delay-2">
+                    <img src="https://images.unsplash.com/photo-1542282088-fe8426682b8f?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Veículo moderno seminovo" loading="eager">
+                </div>
+            </div>
+        </section>
+
+        <section id="sobre" class="section-padding bg-light">
+            <div class="container sobre-grid">
+                <div class="sobre-image reveal">
+                    <img src="https://images.unsplash.com/photo-1560179707-f14e90ef3623?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Loja Shalon Veículos" loading="lazy">
+                </div>
+                
+                <div class="sobre-content reveal delay-2">
+                    <h2>Mais do que vender veículos, queremos oferecer uma experiência de compra tranquila.</h2>
+                    <p>Acreditamos que adquirir um veículo é uma decisão importante. Por isso, trabalhamos com atendimento próximo, informações claras e veículos cuidadosamente avaliados antes de fazerem parte do nosso estoque.</p>
+                    
+                    <div class="stats-grid">
+                        <div class="stat-item">
+                            <h3 class="counter" data-target="2500">0</h3>
+                            <p>Clientes atendidos</p>
+                        </div>
+                        <div class="stat-item">
+                            <h3 class="counter" data-target="3200">0</h3>
+                            <p>Veículos vendidos</p>
+                        </div>
+                        <div class="stat-item">
+                            <h3 class="counter" data-target="15">0</h3>
+                            <p>Anos de experiência</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="servicos" class="section-padding">
+            <div class="container">
+                <h2 class="text-center section-title reveal">Nossos Serviços</h2>
+                <p class="text-center section-subtitle reveal">Soluções completas para você comprar, vender ou trocar seu veículo sem dores de cabeça.</p>
+                
+                <div class="services-grid">
+                    <div class="service-card reveal">
+                        <div class="service-icon"><i class="fas fa-car"></i></div>
+                        <h3>Venda de veículos</h3>
+                        <p>Amplo estoque de seminovos e usados, revisados e com garantia de procedência.</p>
+                    </div>
+                    <div class="service-card reveal delay-1">
+                        <div class="service-icon"><i class="fas fa-money-bill-wave"></i></div>
+                        <h3>Financiamento</h3>
+                        <p>Trabalhamos com as melhores taxas do mercado e aprovação de crédito rápida.</p>
+                    </div>
+                    <div class="service-card reveal delay-2">
+                        <div class="service-icon"><i class="fas fa-exchange-alt"></i></div>
+                        <h3>Troca com Troco</h3>
+                        <p>Use seu veículo atual como entrada e ainda saia com dinheiro no bolso.</p>
+                    </div>
+                    <div class="service-card reveal">
+                        <div class="service-icon"><i class="fas fa-search-dollar"></i></div>
+                        <h3>Avaliação do Usado</h3>
+                        <p>Avaliamos seu veículo usado de forma justa, de acordo com o mercado atual.</p>
+                    </div>
+                    <div class="service-card reveal delay-1">
+                        <div class="service-icon"><i class="fas fa-file-signature"></i></div>
+                        <h3>Documentação</h3>
+                        <p>Despachante próprio para garantir agilidade e segurança na transferência.</p>
+                    </div>
+                    <div class="service-card reveal delay-2">
+                        <div class="service-icon"><i class="fas fa-headset"></i></div>
+                        <h3>Suporte Pós-venda</h3>
+                        <p>Acompanhamento total após a compra para garantir sua máxima satisfação.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="diferenciais" class="section-padding bg-light">
+            <div class="container">
+                <h2 class="text-center section-title reveal">Por que escolher a Shalon?</h2>
+                <p class="text-center section-subtitle reveal">Nosso compromisso é com a sua segurança e satisfação em cada etapa da negociação.</p>
+                
+                <div class="diferenciais-grid">
+                    <div class="dif-card reveal"><i class="fas fa-shield-alt"></i><h3>Veículos com procedência</h3></div>
+                    <div class="dif-card reveal delay-1"><i class="fas fa-user-tie"></i><h3>Atendimento personalizado</h3></div>
+                    <div class="dif-card reveal delay-2"><i class="fas fa-wrench"></i><h3>Estoque revisado</h3></div>
+                    <div class="dif-card reveal delay-3"><i class="fas fa-hand-holding-usd"></i><h3>Financiamento facilitado</h3></div>
+                    <div class="dif-card reveal"><i class="fas fa-balance-scale"></i><h3>Avaliação justa</h3></div>
+                    <div class="dif-card reveal delay-1"><i class="fas fa-handshake"></i><h3>Negociação transparente</h3></div>
+                    <div class="dif-card reveal delay-2"><i class="fas fa-file-alt"></i><h3>Documentação rápida</h3></div>
+                    <div class="dif-card reveal delay-3"><i class="fas fa-users"></i><h3>Equipe especializada</h3></div>
+                </div>
+            </div>
+        </section>
+
+        <section id="estoque" class="section-padding">
+            <div class="container">
+                <h2 class="text-center section-title reveal">Nosso Estoque</h2>
+                <p class="text-center section-subtitle reveal">Confira as melhores oportunidades esperando por você.</p>
+                
+                <div class="filters reveal">
+                    <select class="filter-select" aria-label="Filtrar por Marca">
+                        <option>Marca (Todas)</option>
+                        <option>Volkswagen</option>
+                        <option>Chevrolet</option>
+                        <option>Fiat</option>
+                    </select>
+                    <select class="filter-select" aria-label="Filtrar por Modelo">
+                        <option>Modelo (Todos)</option>
+                    </select>
+                    <select class="filter-select" aria-label="Filtrar por Ano">
+                        <option>Ano (Todos)</option>
+                        <option>A partir de 2020</option>
+                        <option>Até 2019</option>
+                    </select>
+                    <select class="filter-select" aria-label="Filtrar por Preço">
+                        <option>Preço (Todos)</option>
+                        <option>Até R$ 50.000</option>
+                        <option>Acima de R$ 50.000</option>
+                    </select>
+                </div>
+
+                <div class="estoque-grid">
+                    <!-- Cards do Estoque mantidos iguais, estrutura limpa -->
+                    <div class="car-card reveal">
+                        <img src="https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Volkswagen Polo Comfortline" class="car-image" loading="lazy">
+                        <div class="car-content">
+                            <h3 class="car-title">Volkswagen Polo Comfortline</h3>
+                            <div class="car-price">R$ 85.900</div>
+                            <div class="car-details">
+                                <div class="car-detail-item"><i class="far fa-calendar-alt"></i> 2021/2022</div>
+                                <div class="car-detail-item"><i class="fas fa-tachometer-alt"></i> 34.000 km</div>
+                                <div class="car-detail-item"><i class="fas fa-gas-pump"></i> Flex</div>
+                                <div class="car-detail-item"><i class="fas fa-cog"></i> Auto</div>
+                            </div>
+                            <a href="#" class="btn btn-whatsapp wa-link" data-car="Volkswagen Polo Comfortline 2021" target="_blank">Tenho Interesse</a>
+                        </div>
+                    </div>
+                    
+                    <div class="car-card reveal delay-1">
+                        <img src="https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Chevrolet Tracker Premier" class="car-image" loading="lazy">
+                        <div class="car-content">
+                            <h3 class="car-title">Chevrolet Tracker Premier</h3>
+                            <div class="car-price">R$ 115.000</div>
+                            <div class="car-details">
+                                <div class="car-detail-item"><i class="far fa-calendar-alt"></i> 2020/2021</div>
+                                <div class="car-detail-item"><i class="fas fa-tachometer-alt"></i> 42.500 km</div>
+                                <div class="car-detail-item"><i class="fas fa-gas-pump"></i> Flex</div>
+                                <div class="car-detail-item"><i class="fas fa-cog"></i> Auto</div>
+                            </div>
+                            <a href="#" class="btn btn-whatsapp wa-link" data-car="Chevrolet Tracker Premier 2020" target="_blank">Tenho Interesse</a>
+                        </div>
+                    </div>
+
+                    <div class="car-card reveal delay-2">
+                        <img src="https://images.unsplash.com/photo-1541899481282-d53bffe3c35d?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Honda Civic EXL" class="car-image" loading="lazy">
+                        <div class="car-content">
+                            <h3 class="car-title">Honda Civic EXL</h3>
+                            <div class="car-price">R$ 128.500</div>
+                            <div class="car-details">
+                                <div class="car-detail-item"><i class="far fa-calendar-alt"></i> 2019/2020</div>
+                                <div class="car-detail-item"><i class="fas fa-tachometer-alt"></i> 58.000 km</div>
+                                <div class="car-detail-item"><i class="fas fa-gas-pump"></i> Flex</div>
+                                <div class="car-detail-item"><i class="fas fa-cog"></i> Auto</div>
+                            </div>
+                            <a href="#" class="btn btn-whatsapp wa-link" data-car="Honda Civic EXL 2019" target="_blank">Tenho Interesse</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="depoimentos" class="section-padding bg-light">
+            <div class="container">
+                <h2 class="text-center section-title reveal">O que nossos clientes dizem</h2>
+                <p class="text-center section-subtitle reveal">Histórias reais de quem realizou um ótimo negócio conosco.</p>
+                
+                <!-- CORREÇÃO UI: Carrossel nativo por swipe (scroll-snap) em vez de JS forçado -->
+                <div class="carousel-wrapper reveal">
+                    <div class="carousel-track">
+                        <div class="depoimento-card">
+                            <div class="stars">
+                                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                            </div>
+                            <p class="depoimento-text">"Atendimento impecável! Comprei meu primeiro carro na Shalon e fui muito bem orientado. Recomendo de olhos fechados."</p>
+                            <div class="depoimento-author">
+                                <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="Foto cliente" loading="lazy">
+                                <div class="author-info">
+                                    <h4>Carlos Eduardo</h4>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="depoimento-card">
+                            <div class="stars">
+                                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                            </div>
+                            <p class="depoimento-text">"Consegui aprovar meu financiamento muito rápido. O carro estava impecável, revisado e limpo. Excelente experiência."</p>
+                            <div class="depoimento-author">
+                                <img src="https://randomuser.me/api/portraits/women/44.jpg" alt="Foto cliente" loading="lazy">
+                                <div class="author-info">
+                                    <h4>Mariana Silva</h4>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="depoimento-card">
+                            <div class="stars">
+                                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                            </div>
+                            <p class="depoimento-text">"Fizeram uma avaliação super justa no meu usado na troca. Negociação transparente do início ao fim."</p>
+                            <div class="depoimento-author">
+                                <img src="https://randomuser.me/api/portraits/men/67.jpg" alt="Foto cliente" loading="lazy">
+                                <div class="author-info">
+                                    <h4>Roberto Almeida</h4>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="depoimento-card">
+                            <div class="stars">
+                                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                            </div>
+                            <p class="depoimento-text">"Carros com laudo cautelar aprovado e garantia. Isso me deu muita segurança na hora de fechar negócio."</p>
+                            <div class="depoimento-author">
+                                <img src="https://randomuser.me/api/portraits/women/68.jpg" alt="Foto cliente" loading="lazy">
+                                <div class="author-info">
+                                    <h4>Patrícia Ribeiro</h4>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="faq" class="section-padding">
+            <div class="container">
+                <h2 class="text-center section-title reveal">Dúvidas Frequentes</h2>
+                <p class="text-center section-subtitle reveal">Respostas rápidas para facilitar a sua decisão.</p>
+                
+                <div class="faq-container reveal">
+                    <div class="faq-item">
+                        <button class="faq-question" aria-expanded="false">
+                            Os veículos possuem garantia? <i class="fas fa-chevron-down"></i>
+                        </button>
+                        <div class="faq-answer">
+                            <div class="faq-answer-inner">
+                                Sim. Todos os nossos veículos seminovos e usados são revisados antes da entrega e possuem garantia legal de 90 dias para motor e câmbio, conforme previsto em lei.
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="faq-item">
+                        <button class="faq-question" aria-expanded="false">
+                            Aceitam troca? <i class="fas fa-chevron-down"></i>
+                        </button>
+                        <div class="faq-answer">
+                            <div class="faq-answer-inner">
+                                Com certeza! Aceitamos seu carro ou moto usada como parte do pagamento. Fazemos uma avaliação justa baseada nos valores de mercado e no estado de conservação do veículo.
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <button class="faq-question" aria-expanded="false">
+                            Posso financiar? <i class="fas fa-chevron-down"></i>
+                        </button>
+                        <div class="faq-answer">
+                            <div class="faq-answer-inner">
+                                Sim, trabalhamos em parceria com as maiores financeiras do mercado para garantir as melhores taxas. Você pode financiar em até 60x, dependendo do ano do veículo e da aprovação do crédito.
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contato" class="section-padding bg-light">
+            <div class="container contato-grid">
+                <div class="map-container reveal">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3393.187313885235!2d-52.3683884!3d-31.7383637!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x9511b51e06e3009d%3A0x6a0a071d7c35c363!2sR.%20Maj.%20Francisco%20Nunes%20de%20Souza%2C%204056%20-%20Fragata%2C%20Pelotas%20-%20RS%2C%2096045-210!5e0!3m2!1spt-BR!2sbr!4v1698765432109!5m2!1spt-BR!2sbr" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" aria-label="Mapa de localização Shalon Veículos"></iframe>
+                </div>
+                
+                <div class="contact-info reveal delay-2">
+                    <h2 class="section-title">Venha tomar um café conosco</h2>
+                    <p class="section-subtitle" style="margin-left: 0; text-align: left;">Estamos prontos para te receber e mostrar as melhores ofertas do nosso estoque presencialmente.</p>
+                    
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h4>Endereço</h4>
+                            <p>Rua Major Francisco Nunes de Souza, 4056<br>Fragata, Pelotas - RS</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <i class="fab fa-whatsapp"></i>
+                        <div>
+                            <h4>Telefones / WhatsApp</h4>
+                            <p>(53) 99132-7717<br>(53) 98405-9917</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <i class="far fa-clock"></i>
+                        <div>
+                            <h4>Horário de Funcionamento</h4>
+                            <p>Segunda a Sexta: 08:30 às 18:30<br>Sábado: 08:30 às 12:30</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="cta-section">
+            <div class="container reveal">
+                <h2>Seu próximo veículo pode estar aqui.</h2>
+                <p>Não perca tempo! Fale com um de nossos consultores agora mesmo e garanta as melhores condições de negociação da cidade.</p>
+                <a href="#" class="btn btn-whatsapp wa-link" target="_blank" style="font-size: 1.2rem; padding: 16px 36px;">
+                    <i class="fab fa-whatsapp"></i> Conversar pelo WhatsApp
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="#" class="logo" style="color: white;">Shalon<span style="color: var(--color-accent);">.</span></a>
+                    <p>Qualidade, procedência e transparência na compra e venda de veículos em Pelotas e região.</p>
+                    <!-- CORREÇÃO DE CONFIANÇA: CNPJ Adicionado -->
+                    <p style="margin-top: 15px; font-size: 0.9rem; color: #64748B;">CNPJ: 00.000.000/0001-00</p>
+                </div>
+                
+                <div class="footer-links-container">
+                    <h4 class="footer-title">Links Rápidos</h4>
+                    <div class="footer-links">
+                        <a href="#estoque">Nosso Estoque</a>
+                        <a href="#servicos">Serviços</a>
+                        <a href="#diferenciais">Vantagens</a>
+                        <a href="#faq">Dúvidas (FAQ)</a>
+                    </div>
+                </div>
+
+                <div class="footer-links-container">
+                    <h4 class="footer-title">Redes Sociais</h4>
+                    <div class="social-links">
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2026 Shalon Veículos. Todos os direitos reservados.</p>
+                <div class="footer-links" style="flex-direction: row; gap: 1rem;">
+                    <a href="#">Política de Privacidade</a>
+                    <a href="#">Termos de Uso</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Botão Flutuante WhatsApp -->
+    <a href="#" class="float-wa wa-link" target="_blank" aria-label="Fale conosco no WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            // WhatsApp Dinâmico
+            const whatsapp = "5553991327717";
+            const waLinks = document.querySelectorAll('.wa-link');
+            
+            waLinks.forEach(link => {
+                let defaultText = "Olá! Vim pelo site e gostaria de mais informações.";
+                if(link.hasAttribute('data-car')) {
+                    const carName = link.getAttribute('data-car');
+                    defaultText = `Olá! Vi o ${carName} no site e tenho interesse. Ainda está disponível?`;
+                }
+                const waUrl = `https://wa.me/${whatsapp}?text=${encodeURIComponent(defaultText)}`;
+                link.setAttribute('href', waUrl);
+            });
+
+            // Menu Mobile
+            const menuToggle = document.getElementById('menu-toggle');
+            const navLinks = document.getElementById('nav-links');
+            const navItems = navLinks.querySelectorAll('a');
+
+            menuToggle.addEventListener('click', () => {
+                navLinks.classList.toggle('active');
+                const icon = menuToggle.querySelector('i');
+                if(navLinks.classList.contains('active')){
+                    icon.classList.remove('fa-bars');
+                    icon.classList.add('fa-times');
+                } else {
+                    icon.classList.remove('fa-times');
+                    icon.classList.add('fa-bars');
+                }
+            });
+
+            navItems.forEach(item => {
+                item.addEventListener('click', () => {
+                    if (window.innerWidth <= 768) {
+                        navLinks.classList.remove('active');
+                        menuToggle.querySelector('i').classList.remove('fa-times');
+                        menuToggle.querySelector('i').classList.add('fa-bars');
+                    }
+                });
+            });
+
+            // Header Scrolled
+            const header = document.getElementById('header');
+            window.addEventListener('scroll', () => {
+                if (window.scrollY > 50) {
+                    header.classList.add('scrolled');
+                } else {
+                    header.classList.remove('scrolled');
+                }
+            });
+
+            // Scroll Reveal
+            const revealElements = document.querySelectorAll('.reveal');
+            const revealObserver = new IntersectionObserver((entries, observer) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('active');
+                        observer.unobserve(entry.target); 
+                    }
+                });
+            }, {
+                root: null,
+                threshold: 0.15,
+                rootMargin: "0px 0px -50px 0px"
+            });
+            revealElements.forEach(el => revealObserver.observe(el));
+
+            // Contadores
+            const counters = document.querySelectorAll('.counter');
+            const speed = 200;
+            const countObserver = new IntersectionObserver((entries, observer) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        const counter = entry.target;
+                        const updateCount = () => {
+                            const target = +counter.getAttribute('data-target');
+                            const count = +counter.innerText.replace('+', '');
+                            const inc = target / speed;
+                            if (count < target) {
+                                counter.innerText = Math.ceil(count + inc);
+                                setTimeout(updateCount, 10);
+                            } else {
+                                counter.innerText = target + "+";
+                            }
+                        };
+                        updateCount();
+                        observer.unobserve(counter);
+                    }
+                });
+            }, { threshold: 0.5 });
+            counters.forEach(counter => countObserver.observe(counter));
+
+            // FAQ Accordion
+            const faqItems = document.querySelectorAll('.faq-item');
+            faqItems.forEach(item => {
+                const question = item.querySelector('.faq-question');
+                const answer = item.querySelector('.faq-answer');
+
+                question.addEventListener('click', () => {
+                    const isActive = item.classList.contains('active');
+                    faqItems.forEach(otherItem => {
+                        otherItem.classList.remove('active');
+                        otherItem.querySelector('.faq-answer').style.maxHeight = null;
+                        otherItem.querySelector('.faq-question').setAttribute('aria-expanded', 'false');
+                    });
+                    if (!isActive) {
+                        item.classList.add('active');
+                        answer.style.maxHeight = answer.scrollHeight + "px";
+                        question.setAttribute('aria-expanded', 'true');
+                    }
+                });
+            });
+        });
+    </script>
+</body>
+</html>
